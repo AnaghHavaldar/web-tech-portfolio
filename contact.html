@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anagh Havaldar | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="index.html">Anagh<span>.</span> <small>1MV24CS019</small></a>
+        <button class="menu-btn" aria-label="Toggle menu">&#9776;</button>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="wrap narrow">
+        <div class="page-head">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>Contact Details</h1>
+            <p class="muted">Reach out directly or send a quick message below.</p>
+        </div>
+
+        <div class="contact-grid">
+            <section class="panel">
+                <h2>Direct Channels</h2>
+                <dl class="contact-list">
+                    <dt>Email</dt><dd><a href="mailto:anaghhavaldar999@gmail.com">anaghhavaldar999@gmail.com</a></dd>
+                    <dt>Phone</dt><dd>+91 9483725339</dd>
+                    <dt>Location</dt><dd>Bengaluru, Karnataka, India</dd>
+                    <dt>Institution</dt><dd>Sir MVIT, Dept. of CSE</dd>
+                    <dt>LinkedIn</dt><dd>linkedin.com/in/anagh-havaldar</dd>
+                </dl>
+            </section>
+
+            <section class="panel">
+                <h2>Quick Message</h2>
+                <form id="contactForm" class="cform">
+                    <label for="cname">Your Name</label>
+                    <input type="text" id="cname" placeholder="Enter your name" required>
+                    <label for="cmsg">Message</label>
+                    <textarea id="cmsg" rows="3" placeholder="Write a brief message" required></textarea>
+                    <button type="submit" class="btn primary">Send Note &rarr;</button>
+                    <p id="formNotice" class="notice"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; <span id="year">2026</span> Anagh Havaldar &middot; Contact</p>
+    </footer>
+</body>
+</html>
